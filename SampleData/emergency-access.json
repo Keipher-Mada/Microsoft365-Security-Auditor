@@ -1,0 +1,12 @@
+[
+  {
+    "userPrincipalName": "jack@example.com",
+    "signInAlertsConfigured": true,
+    "lastAccessTest": "2026-12-10"
+  },
+  {
+    "userPrincipalName": "kate@example.com",
+    "signInAlertsConfigured": false,
+    "lastAccessTest": "2026-07-01"
+  }
+]

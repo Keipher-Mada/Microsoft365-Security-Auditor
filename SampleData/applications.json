@@ -1,0 +1,29 @@
+[
+  {
+    "displayName": "Ledger Reporting",
+    "accountEnabled": true,
+    "permissionType": "Application",
+    "grantedPermissions": ["Reports.Read.All"],
+    "approvedPermissions": ["Reports.Read.All"],
+    "lastObservedActivity": "2026-12-23",
+    "activityEvidenceAvailable": true
+  },
+  {
+    "displayName": "Mail Insights",
+    "accountEnabled": true,
+    "permissionType": "Application",
+    "grantedPermissions": ["Mail.Read", "Mail.ReadWrite"],
+    "approvedPermissions": ["Mail.Read"],
+    "lastObservedActivity": "2026-12-24",
+    "activityEvidenceAvailable": true
+  },
+  {
+    "displayName": "Northwind Archive",
+    "accountEnabled": true,
+    "permissionType": "Application",
+    "grantedPermissions": ["Files.Read.All"],
+    "approvedPermissions": ["Files.Read.All"],
+    "lastObservedActivity": "2026-06-01",
+    "activityEvidenceAvailable": true
+  }
+]

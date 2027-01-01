@@ -1,0 +1,44 @@
+[
+  {
+    "policyId": "CA-001",
+    "displayName": "Require MFA for All Users",
+    "state": "enabled",
+    "target": "AllUsers",
+    "excludedUsers": [
+      "ian@example.com",
+      "jack@example.com",
+      "kate@example.com"
+    ],
+    "approvedEmergencyExclusions": [
+      "jack@example.com",
+      "kate@example.com"
+    ],
+    "grantControl": "MFA"
+  },
+  {
+    "policyId": "CA-002",
+    "displayName": "Block Legacy Authentication",
+    "state": "enabledForReportingButNotEnforced",
+    "target": "AllUsers",
+    "excludedUsers": [
+      "jack@example.com",
+      "kate@example.com"
+    ],
+    "grantControl": "Block",
+    "clientApps": [
+      "ExchangeActiveSync",
+      "OtherLegacyClients"
+    ]
+  },
+  {
+    "policyId": "CA-003",
+    "displayName": "Require Phishing Resistant MFA for Administrators",
+    "state": "enabledForReportingButNotEnforced",
+    "target": "Administrators",
+    "excludedUsers": [
+      "jack@example.com",
+      "kate@example.com"
+    ],
+    "grantControl": "PhishingResistantMFA"
+  }
+]

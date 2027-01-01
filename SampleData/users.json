@@ -1,0 +1,121 @@
+[
+  {
+    "displayName": "Alan Smith",
+    "userPrincipalName": "alan@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": [],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-20"
+  },
+  {
+    "displayName": "Bob Brown",
+    "userPrincipalName": "bob@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": ["Global Administrator"],
+    "mfaRegistered": false,
+    "lastSuccessfulSignIn": "2026-12-21"
+  },
+  {
+    "displayName": "Charlie Wilson",
+    "userPrincipalName": "charlie@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": [],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-06-01"
+  },
+  {
+    "displayName": "David Taylor",
+    "userPrincipalName": "david@example.com",
+    "accountEnabled": true,
+    "userType": "Guest",
+    "roles": [],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-15"
+  },
+  {
+    "displayName": "Edward Jones",
+    "userPrincipalName": "edward@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": ["User Administrator"],
+    "mfaRegistered": null,
+    "lastSuccessfulSignIn": "2026-12-20"
+  },
+  {
+    "displayName": "Frank Miller",
+    "userPrincipalName": "frank@example.com",
+    "accountEnabled": false,
+    "userType": "Member",
+    "roles": ["Global Administrator"],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-01"
+  },
+  {
+    "displayName": "George Harris",
+    "userPrincipalName": "george@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": ["Global Administrator"],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-22",
+    "jobFunction": "First Line IT Support",
+    "approvedRoles": ["Helpdesk Administrator"],
+    "authenticationMethod": "FIDO2",
+    "emergencyAccess": false
+  },
+  {
+    "displayName": "Hannah Clark",
+    "userPrincipalName": "hannah@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": ["Security Administrator"],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-23",
+    "jobFunction": "Security Administrator",
+    "approvedRoles": ["Security Administrator"],
+    "authenticationMethod": "SMS",
+    "emergencyAccess": false
+  },
+  {
+    "displayName": "Ian Walker",
+    "userPrincipalName": "ian@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": [],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-24",
+    "jobFunction": "Finance",
+    "approvedRoles": [],
+    "authenticationMethod": "Authenticator",
+    "emergencyAccess": false
+  },
+  {
+    "displayName": "Jack Robinson",
+    "userPrincipalName": "jack@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": ["Global Administrator"],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-10",
+    "jobFunction": "Emergency Access",
+    "approvedRoles": ["Global Administrator"],
+    "authenticationMethod": "FIDO2",
+    "emergencyAccess": true
+  },
+  {
+    "displayName": "Kate Thompson",
+    "userPrincipalName": "kate@example.com",
+    "accountEnabled": true,
+    "userType": "Member",
+    "roles": ["Global Administrator"],
+    "mfaRegistered": true,
+    "lastSuccessfulSignIn": "2026-12-10",
+    "jobFunction": "Emergency Access",
+    "approvedRoles": ["Global Administrator"],
+    "authenticationMethod": "FIDO2",
+    "emergencyAccess": true
+  }
+]
