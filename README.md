@@ -80,7 +80,7 @@ Live mode uses the read-only Graph permissions `User.Read.All` and `RoleManageme
 
 ## Use of AI
 
-I used ChatGPT to help plan the lab, write and troubleshoot the PowerShell script, and put together the documentation. I set up the test environment, ran the audits and checked the results myself. My main aim was to understand the security issues, why they matter and how to address them, rather than write every line of code from scratch.
+I used ChatGPT to help plan the lab, write and troubleshoot the PowerShell script. I set up the test environment, ran the audits and checked the results myself. My main aim was to understand the security issues, why they matter and how to address them, rather than write every line of code from scratch.
 
 ## What I learned and limitations
 
